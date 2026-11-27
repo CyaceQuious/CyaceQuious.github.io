@@ -28,7 +28,7 @@ Advised by Prof. Hao Zhao
 
 - Took part in CVPR2025 Autonomous Grand Challenge e2e driving track, winning the **3rd** place.
 
-### Since 09/2025
+### 09/2025-08/2026
 
 **Tsinghua Statistical Artificial Intelligence & Learning(TSAIL) Group**, Tsinghua University
 
@@ -36,9 +36,17 @@ Advised by Prof. Hang Su
 
 - Featuring world-model grounded manipulation, especially leveraging the great potential of video generation models.
 
+### 09/2025-08/2026
+
+**T-STAR Lab**, College of AI, Tsinghua University
+
+Advised By Prof. Yinpeng Dong
+
+- Investigate emerging risks in agentic embodied intelligence systems and conduct robustness evaluations and red-team testing of robotic agents.
+
 ## Internships
 
-### Since 02/2026
+### 02/2026-12/2026
 
 **Shengshu Technology**, Beijing
 
@@ -72,6 +80,9 @@ MotuBrain Team
 2025: **National Scholarship**, by *Ministry of Education of China*.
 
 2025: **Scholarship for Sports Excellence**, by *Zhili College*.
+
+2026: **Jiang Nanxiang Scholarship**, by *Tsinghua University*.
+
 
 ## Skills
 
