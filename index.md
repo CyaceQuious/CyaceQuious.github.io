@@ -36,7 +36,7 @@ Advised by Prof. Hang Su
 
 - Featuring world-model grounded manipulation, especially leveraging the great potential of video generation models.
 
-### 09/2025-08/2026
+### Since 09/2026
 
 **T-STAR Lab**, College of AI, Tsinghua University
 
